@@ -1,0 +1,6 @@
+{
+  "name": "HEALTH TRACKER",
+  "description": "Privacy-first, offline-capable health, nutrition, activity, and body transformation tracker with Indian & international food databases, AI meal photo estimation, barcode lookup, and encrypted local backups.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
